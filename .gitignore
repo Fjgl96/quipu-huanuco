@@ -1,0 +1,6 @@
+# El corpus no se redistribuye (sección 8 de las bases): se descarga del commit fijado en src/run.py
+data/
+__pycache__/
+*.pyc
+.vscode/
+.idea/

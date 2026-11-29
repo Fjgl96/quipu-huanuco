@@ -1,0 +1,588 @@
+﻿okr_id,quipu_id,alias,museo,procedencia,n_cuerdas,n_faltantes,n_grupos,saltos_orden,suma,d_grupo,k_grupo,p_grupo,z_grupo,n_unidades_grupo,evaluable_grupo,motivo_grupo,d_cuerda,k_cuerda,p_cuerda,z_cuerda,n_unidades_cuerda,evaluable_cuerda,motivo_cuerda
+KH0156,QU0152,UR1140;AS140;N009,"Ethnologisches Museum, Berlin, Germany",Nazca,180,0,20,0,4238.0,0.053901125345797905,7.0,0.12437810945273632,-1.247540772986927,20.0,True,,0.003736444442282164,6.0,0.009950248756218905,-1.7543404597513028,180.0,True,
+KH0112,QU0109,UR1099;AS099,"Ethnologisches Museum, Berlin, Germany",Pachacamac,48,0,16,0,15505.0,0.09735336456148165,6.0,0.3482587064676617,-0.3758201943893244,16.0,True,,0.04782095566112693,6.0,0.6766169154228856,0.5494682587763626,48.0,True,
+KH0007,QU0006,AS006,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,42,0,12,0,1314.0,0.12127916647052363,6.0,0.03980099502487562,-1.677712321940925,12.0,True,,0.04908283513000356,6.0,0.13930348258706468,-1.1311533568577339,42.0,True,
+KH0157,QU0153,UR1141;AS141,"Ethnologisches Museum, Berlin, Germany",Ica,20,0,10,0,440.0,0.1447516401124648,6.0,0.7860696517412935,0.5282325396644002,10.0,True,,0.08556701030927834,6.0,0.835820895522388,0.9752445729614088,20.0,True,
+KH0175,QU0171,AS159,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,35,0,8,0,483.0,0.14505560180145566,6.0,0.014925373134328358,-2.0087584835043444,8.0,True,,0.06223986681180763,6.0,0.1691542288557214,-1.0544491330895778,35.0,True,
+KH0482,QU0467,UR246,"Ethnologisches Museum, Berlin, Germany",Pachacamac,34,0,8,0,2281.0,0.15299854919844347,6.0,0.009950248756218905,-2.6543940855830295,8.0,True,,0.024193584835734014,6.0,0.024875621890547265,-2.4274650383116145,34.0,True,
+KH0036,QU0035,UR1033B;AS033B,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,18,0,6,0,107.0,0.1705366605646016,6.0,0.15422885572139303,-1.0782447804029538,6.0,True,,0.09509586665382022,6.0,0.3880597014925373,-0.32738208976696975,18.0,True,
+KH0188,QU0183,AS171,"Ethnologisches Museum, Berlin, Germany",Ica,23,0,12,0,400.0,0.1890721649484536,6.0,0.845771144278607,1.0387559417066574,12.0,True,,0.07871134020618556,6.0,0.44776119402985076,-0.2429325440225606,23.0,True,
+KH0164,QU0160,UR1148;AS148,"Ethnologisches Museum, Berlin, Germany",Ocucaje,20,0,10,0,12336.0,0.2323164453715218,6.0,0.6119402985074627,0.2672566942150287,10.0,True,,0.19566198091955533,7.0,0.9253731343283582,1.5129854972877617,20.0,True,
+KH0234,QU0228,AS214,"Hood Museum of Art, Hanover, NH, USA",,20,0,6,0,188.0,0.26124150032901955,6.0,0.03980099502487562,-1.842503466764639,6.0,True,,0.08280324632594868,6.0,0.19900497512437812,-0.9281193164386417,20.0,True,
+KH0494,QU0479,UR258,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,41,0,6,0,1993.0,0.26901371294375676,6.0,0.004975124378109453,-3.39392037021276,6.0,True,,0.0632730943605499,7.0,0.04477611940298507,-1.7777326931126414,41.0,True,
+KH0582,QU0567,PE051B,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,34,0,12,0,249.0,0.31052043224444165,6.0,0.39800995024875624,-0.3075988647551548,12.0,True,,0.2482541885516245,7.0,0.5422885572139303,0.1911757957044611,34.0,True,
+KH0268,QU0261,UR036;UR133,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",7,0,6,0,18.0,0.3264604810996564,6.0,0.21890547263681592,-0.8125048560253324,6.0,True,,0.2943871706758305,6.0,0.417910447761194,-0.11005056067993238,7.0,True,
+KH0343,QU0329,UR107,"Biblioteca Museo Temple Radicati, Lima, Peru",,25,0,12,0,288.0,0.3787943871706758,6.0,0.029850746268656716,-1.5275294708697815,12.0,True,,0.3518041237113402,6.0,0.0945273631840796,-1.823347562729318,25.0,True,
+KH0103,QU0100,AS090;N002,"Museum Fünf Kontinente, Munich, Germany",Peru,56,0,8,0,12902.0,0.3866866321372695,6.0,0.9950248756218906,2.9302007062689004,8.0,True,,0.057488090234551675,6.0,0.8855721393034826,1.1636512618482981,56.0,True,
+KH0277,QU0269,UR047,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",43,0,6,4,476.0,0.5042883132634497,6.0,0.7562189054726368,0.5431689159919558,6.0,True,,0.05258598284674694,6.0,0.6716417910447762,0.062148855329081314,43.0,True,
+KH0191,QU0186,AS174,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,13,0,7,0,205.0,0.5144581342720643,6.0,0.029850746268656716,-1.7687636978262258,7.0,True,,0.5144581342720643,6.0,0.2835820895522388,-1.0404831702333361,13.0,True,
+KH0218,QU0212,AS200,"American Museum of Natural History, New York, NY, USA",probably Central Coast Late Period,37,0,17,0,1949.0,0.5654022945946374,6.0,0.30845771144278605,-0.5011278540183183,17.0,True,,0.5612976255335804,6.0,0.6019900497512438,0.5572129512725787,37.0,True,
+KH0194,QU0189,AS177,"Ethnologisches Museum, Berlin, Germany",near Lima,15,0,6,0,400.0,0.5718041237113402,6.0,0.527363184079602,0.1049432266095342,6.0,True,,0.10592783505154639,6.0,0.40298507462686567,-0.19258199109268206,15.0,True,
+KH0163,QU0159,UR1147;AS147,"Ethnologisches Museum, Berlin, Germany",Ocucaje,18,0,9,0,1308.0,0.5922160219426842,6.0,0.9203980099502488,1.4015280057859354,9.0,True,,0.23139127967464296,6.0,0.04477611940298507,-2.2494499817215656,18.0,True,
+KH0159,QU0155,UR1143;AS143,"Ethnologisches Museum, Berlin, Germany",Ica,30,0,9,0,362158.0,0.6042583339059792,6.0,0.9502487562189055,1.8950395449250317,9.0,True,,0.2066411407950155,6.0,0.29850746268656714,-0.5334358476160459,30.0,True,
+KH0235,QU0229,AS215,"Hood Museum of Art, Hanover, NH, USA",Nazca,27,0,10,1,146.0,0.6802711481429177,6.0,0.9502487562189055,1.7198569138231325,10.0,True,,0.1460245728004519,6.0,0.11442786069651742,-1.36493291989391,27.0,True,
+KH0202,QU0196,AS184,"Ethnologisches Museum, Berlin, Germany",,9,0,8,0,139.0,0.7494622858414298,6.0,0.5472636815920398,-0.07191088381544666,8.0,True,,0.7494622858414298,6.0,0.9154228855721394,0.9242169604132883,9.0,True,
+KH0567,QU0552,PE037,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Costa Central, Huacho",26,0,7,0,9319.0,0.7580422659393347,6.0,0.845771144278607,0.9865681699099297,7.0,True,,0.03184714080423213,6.0,0.009950248756218905,-2.341245160986572,26.0,True,
+KH0005,QU0004,AS004,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,19,0,7,0,4685.0,0.8095127023072098,6.0,0.7114427860696517,0.5893968825026017,7.0,True,,0.3215812694605508,6.0,1.0,3.034844606405953,19.0,True,
+KH0408,QU0392,UR169,"American Museum of Natural History, New York, NY, USA","Ica Valley, near Callango",41,0,8,0,504.0,0.8376288659793814,6.0,1.0,5.141572743124057,8.0,True,,0.1058976056493435,7.0,0.38308457711442784,-0.18221541651953954,41.0,True,
+KH0385,QU0369,UR145,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Acari,32,0,28,0,8217.0,0.9604741992023075,6.0,0.9900497512437811,2.4256060720013966,28.0,True,,0.9604741992023075,6.0,1.0,3.1815196844644063,32.0,True,
+KH0536,QU0521,PE004,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,13,0,10,0,501.0,1.0403728625223778,6.0,0.845771144278607,1.1208629752051762,10.0,True,,0.7932176883346709,6.0,0.6218905472636815,-0.6355190419210135,13.0,True,
+KH0131,QU0128,UR1117;AS117,"Ethnologisches Museum, Berlin, Germany",Ica,11,0,7,0,4793.0,1.5776142613476267,6.0,1.0,2.1972410437726397,7.0,True,,1.352702932326137,6.0,0.5870646766169154,-0.6722543656223414,11.0,True,
+KH0001,QU0399,UR176,"American Museum of Natural History, New York, NY, USA",Chuquitanta,96,0,4,0,6628.0,,,,,,False,menos de 6 grupos,0.020226592587523084,6.0,0.5920398009950248,0.18101447242942165,96.0,True,
+KH0002,QU0001,AS001,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,14,0,4,0,378.0,,,,,,False,menos de 6 grupos,0.37375225004090984,6.0,0.5671641791044776,0.18794724166306387,14.0,True,
+KH0003,QU0002,AS002,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,7,0,3,1,234.0,,,,,,False,menos de 6 grupos,0.7675566129174376,6.0,0.7711442786069652,0.2917781003316875,7.0,True,
+KH0004,QU0003,AS003,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,7,0,2,0,152.0,,,,,,False,menos de 6 grupos,0.8167390124796527,6.0,0.6567164179104478,0.09958127509278247,7.0,True,
+KH0006,QU0005,AS005,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,40,9,11,0,119.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0008,QU0007,AS007,"National Museum of the American Indian, New York, NY; Washington D.C., USA",,146,10,37,0,2703.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0009,QU0008,AS008,"Pitt Rivers Museum, University of Oxford, Oxford, England",,225,48,45,1,86429.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0010,QU0009,AS009,"Pitt Rivers Museum, University of Oxford, Oxford, England",,28,17,5,0,469.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0011,QU0010,AS010,"Niedersächsisches Landesmuseum, Hannover, Germany",,25,5,11,1,172.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0012,QU0011,AS011,"Niedersächsisches Landesmuseum, Hannover, Germany",,15,4,2,0,1390.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0013,QU0012,AS012,"Niedersächsisches Landesmuseum, Hannover, Germany",,85,55,6,0,170.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0014,QU0013,AS013,"Niedersächsisches Landesmuseum, Hannover, Germany",,89,49,10,1,395.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0015,QU0014,AS014,"British Museum, London, England",,42,0,1,0,2246.0,,,,,,False,menos de 6 grupos,0.030744232587601332,6.0,0.0845771144278607,-1.474533840730322,42.0,True,
+KH0016,QU0015,AS015,"Penn Museum, Philadelphia, PA, USA",,12,3,3,0,9.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0017,QU0016,AS016,"Penn Museum, Philadelphia, PA, USA",,7,0,1,0,24.0,,,,,,False,menos de 6 grupos,0.5876288659793814,6.0,0.2935323383084577,-1.2145155782257482,7.0,True,
+KH0018,QU0017,AS017,"Penn Museum, Philadelphia, PA, USA",,20,3,2,0,42.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0019,QU0018,AS018,"Penn Museum, Philadelphia, PA, USA",,9,0,1,0,630.0,,,,,,False,menos de 6 grupos,0.14776632302405499,6.0,1.0,0.9974968671630001,9.0,True,
+KH0020,QU0019,AS019,"Penn Museum, Philadelphia, PA, USA",,9,5,2,0,1943.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0021,QU0020,AS020,"Penn Museum, Philadelphia, PA, USA",,10,0,2,0,334.0,,,,,,False,menos de 6 grupos,0.24007654793505773,6.0,0.9751243781094527,1.8935884435227324,10.0,True,
+KH0022,QU0021,AS021,"Penn Museum, Philadelphia, PA, USA",,54,3,7,0,562.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0024,QU0023,AS023,"Penn Museum, Philadelphia, PA, USA",,7,3,1,0,40.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0025,QU0024,AS024,"Penn Museum, Philadelphia, PA, USA",,3,1,1,0,41.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0026,QU0025,AS025,"Penn Museum, Philadelphia, PA, USA",,2,2,2,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0027,QU0026,AS026A,"Penn Museum, Philadelphia, PA, USA",,54,22,6,0,187.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0028,QU0027,AS026B,"Penn Museum, Philadelphia, PA, USA",,105,13,13,0,1338.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0029,QU0028,AS027,"Penn Museum, Philadelphia, PA, USA",,19,5,4,0,260.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0030,QU0029,AS028,"Penn Museum, Philadelphia, PA, USA",,49,21,8,0,5859.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0031,QU0030,AS029,"Wereldmuseum, Rotterdam, Netherlands",Aankoop,87,17,14,0,36956.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0032,QU0031,AS030;UR043,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA","La puntilla, between Paracas and Pisco",22,1,5,0,728.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0033,QU0032,AS031;UR1031;UR044,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,54,5,9,0,2020.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0034,QU0033,UR1032;AS032,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",Nazca,415,266,108,0,257.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0035,QU0034,UR1033A;AS033A,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,12,8,1,0,55.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0037,QU0036,UR1033C;AS033C,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,15,1,8,0,22.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0038,QU0037,UR1033D;AS033D,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,25,2,12,0,212.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0039,QU0038,UR1033E;AS033E,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,4,0,2,0,83.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0040,QU0039,UR1033F;AS033F,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,21,2,3,0,188.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0041,QU0040,UR1033G;AS033G,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,9,6,3,0,72.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0042,QU0041,UR1034;AS034,"Smithsonian National Museum of Natural History, Washington D.C., USA",Pachacamac,108,13,18,0,2217.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0043,QU0042,AS035A,"Brooklyn Museum, Brooklyn, NY, USA",,16,13,4,0,42.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0044,QU0043,AS035B,"Brooklyn Museum, Brooklyn, NY, USA",,4,0,1,0,92.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0045,QU0044,AS035C,"Brooklyn Museum, Brooklyn, NY, USA",,8,0,4,0,946.0,,,,,,False,menos de 6 grupos,0.43126784507748306,6.0,0.3582089552238806,-0.4193968150249291,8.0,True,
+KH0046,QU0045,AS035D,"Brooklyn Museum, Brooklyn, NY, USA",,37,10,8,0,201.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0047,QU0046,AS036,"Museo Jacinto Jijón y Caamaño, Quito, Ecuador","Maranga, Huaca 1",74,16,9,0,1301.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0048,QU0047,AS037,"Museo Jacinto Jijón y Caamaño, Quito, Ecuador",,78,38,7,0,1522.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0049,QU0048,AS038;PE036,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Costa Sur,108,6,7,0,282645.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0050,QU0049,AS039,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,36,6,11,0,112.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0051,QU0050,UR1040;AS040,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,27,3,3,0,1285.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0052,QU0051,AS041,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,2,10,0,1717.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0053,QU0052,AS042,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,11,4,3,0,1191.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0054,QU0053,AS043,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,27,3,3,0,221.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0055,QU0054,AS044,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,87,8,16,11,1063.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0056,QU0055,AS045,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,40,5,10,0,715.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0057,QU0056,AS046;PE041,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,79,31,32,0,847.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0058,QU0057,AS047;PE035,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,81,2,10,0,2322.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0059,QU0058,AS048,"Museo Amano, Lima, Peru",,52,6,12,0,218.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0060,QU0059,UR1049;AS049,"Museo Amano, Lima, Peru",,61,21,3,0,140.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0061,QU0060,AS050,"Ana Maria Soldi, Lima, Peru",,313,195,17,0,25467.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0062,QU0061,UR1051;AS051,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Hacienda Ullujalla y Callengo,30,3,5,4,922.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0063,QU0062,UR1052;AS052,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,20,8,4,0,18.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0064,QU0063,UR1053;AS053,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,20,8,2,0,33.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0065,QU0064,AS054,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,21,2,4,0,2456.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0066,QU0065,AS055,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,3,0,1,0,4582.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0067,QU0066,AS056;UR163,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,8,1,2,0,12671.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0068,QU0067,UR1057;AS057,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,557,398,92,2,861.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0069,QU0068,UR1058;AS058,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,38,20,9,0,1139.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0070,QU0069,AS059,"Óscar Núñez del Prado, Cuzco, Peru",,8,0,2,0,81.0,,,,,,False,menos de 6 grupos,0.15158457426498664,6.0,0.20398009950248755,-0.9992667523720902,8.0,True,
+KH0071,QU0070,AS060,"Óscar Núñez del Prado, Cuzco, Peru",,15,0,4,0,53.0,,,,,,False,menos de 6 grupos,0.11519364448857987,7.0,0.27860696517412936,-0.6011785917048076,15.0,True,
+KH0072,QU0071,AS061,"Óscar Núñez del Prado, Cuzco, Peru",,8,2,2,1,28.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0073,QU0072,AS062,"Óscar Núñez del Prado, Cuzco, Peru",,16,2,8,0,134.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0074,QU0073,AS063,"Óscar Núñez del Prado, Cuzco, Peru",,9,1,3,0,484.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0075,QU0073,AS063,"Óscar Núñez del Prado, Cuzco, Peru",,24,0,3,0,453.0,,,,,,False,menos de 6 grupos,0.17705559727816847,6.0,0.6865671641791045,0.42650141891934806,24.0,True,
+KH0076,QU0074,AS064,"Óscar Núñez del Prado, Cuzco, Peru",,7,3,2,0,22.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0077,QU0075,AS065,"Óscar Núñez del Prado, Cuzco, Peru",,5,0,2,0,701.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0078,QU0075,AS065,"Óscar Núñez del Prado, Cuzco, Peru",,5,3,2,0,19.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0079,QU0076,AS066,"Óscar Núñez del Prado, Cuzco, Peru",,147,5,37,21,2237.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0080,QU0077,AS067,"Óscar Núñez del Prado, Cuzco, Peru",,140,100,13,3,947.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0081,QU0078,AS068;UR281,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Monte de Cacatilla, Valle de Nazca",215,15,36,0,53093.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0082,QU0079,AS069,"Percy Dauelsberg, Arica, Chile",Lluta Valley,1650,1374,432,0,11155.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0083,QU0080,AS070;UR035,"Percy Dauelsberg, Arica, Chile",Mollepampa,88,56,60,0,4125.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0084,QU0081,AS071,"Percy Dauelsberg, Arica, Chile",,252,233,25,0,58.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0086,QU0083,AS073,"Rancho San Juan, Ica, Peru","Rancho San Juan, Ica Valley",25,19,5,0,698.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0087,QU0084,AS074,"Musée du quai Branly - Jacques Chirac, Paris, France",,93,59,21,0,465.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0088,QU0085,AS075,"Musée du quai Branly - Jacques Chirac, Paris, France",Pachacamac,186,91,39,0,573.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0089,QU0086,AS076,"Musée du quai Branly - Jacques Chirac, Paris, France",,15,0,2,0,66.0,,,,,,False,menos de 6 grupos,0.19618869103405193,6.0,0.9751243781094527,2.073594420267072,15.0,True,
+KH0090,QU0087,AS077,"Musée du quai Branly - Jacques Chirac, Paris, France",,33,3,9,0,108.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0091,QU0088,AS078,"Musée du quai Branly - Jacques Chirac, Paris, France","Hacienda Copara, Nazca",27,5,7,0,101.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0092,QU0089,AS079,"Musée du quai Branly - Jacques Chirac, Paris, France",,74,32,17,0,136.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0093,QU0090,AS080,"Musée du quai Branly - Jacques Chirac, Paris, France",,16,1,3,0,445.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0094,QU0091,AS081,"Musée du quai Branly - Jacques Chirac, Paris, France",,8,8,5,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0095,QU0092,AS082,"Musée du quai Branly - Jacques Chirac, Paris, France",,6,1,3,0,455.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0096,QU0093,AS083,"Musée du quai Branly - Jacques Chirac, Paris, France",,3,0,1,0,69.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0097,QU0094,UR1084;AS084,"Musée du quai Branly - Jacques Chirac, Paris, France",,319,61,26,0,40186.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0098,QU0095,AS085,"Musée d’ethnographie de Genève, Geneva, Switzerland",,42,37,5,0,740.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0099,QU0096,AS086;MM1086,"Museum der Kulturen, Basel, Switzerland",Huacho,45,10,1,0,2571.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0100,QU0097,UR1087;AS087;N003,"Museum Fünf Kontinente, Munich, Germany",Peru,89,2,2,0,29396.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0101,QU0098,UR1088;AS088;N006,"Museum Fünf Kontinente, Munich, Germany",Huacho,87,4,25,0,503.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0102,QU0099,AS089,"Museum Fünf Kontinente, Munich, Germany",Peru,27,18,10,0,109.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0104,QU0101,UR1091;AS091,"Museum Fünf Kontinente, Munich, Germany",,89,12,21,0,839.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0105,QU0102,AS092,"Museum Fünf Kontinente, Munich, Germany",Peru,56,6,10,0,800.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0106,QU0103,AS093,"Museum Fünf Kontinente, Munich, Germany",,70,13,10,0,275.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0107,QU0104,AS094,"Museum Fünf Kontinente, Munich, Germany",Peru,6,3,1,0,9.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0108,QU0105,UR1095;AS095;N004,"Museum Fünf Kontinente, Munich, Germany",Pachacamac,146,6,10,0,5970.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0109,QU0106,UR1096;AS096,"Museum Fünf Kontinente, Munich, Germany",Pachacamac,66,22,11,10,207.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0110,QU0107,UR1097;AS097,"Ethnologisches Museum, Berlin, Germany",Pachacamac,64,17,5,0,131.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0111,QU0108,UR1098;AS098,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,80,44,15,0,1171.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0113,QU0110,UR1100;AS100,"Ethnologisches Museum, Berlin, Germany",Ica,66,4,9,0,787.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0114,QU0111,AS101-PART1,"Ethnologisches Museum, Berlin, Germany",Pachacamac,9,0,2,0,700.0,,,,,,False,menos de 6 grupos,0.24300441826215016,6.0,0.009950248756218905,-2.6041868097655194,9.0,True,
+KH0115,QU0112,AS101-PART2,"Ethnologisches Museum, Berlin, Germany",Pachacamac,16,0,2,0,920.0,,,,,,False,menos de 6 grupos,0.1373823397579561,6.0,0.7910447761194029,0.890480837051562,16.0,True,
+KH0116,QU0113,UR1102;AS102,"Ethnologisches Museum, Berlin, Germany",Pachacamac,18,0,3,0,641.0,,,,,,False,menos de 6 grupos,0.11933673223217588,6.0,0.7562189054726368,0.7027784186569916,18.0,True,
+KH0117,QU0114,UR1103;AS103;N012,"Ethnologisches Museum, Berlin, Germany",Ica,43,1,5,0,15196.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0118,QU0115,UR1104;AS104;UR224,"Ethnologisches Museum, Berlin, Germany",Pachacamac,21,0,4,0,205515.0,,,,,,False,menos de 6 grupos,0.19568865205319808,7.0,0.5373134328358209,0.13262585646797154,21.0,True,
+KH0119,QU0116,UR1105;AS105;N016,"Ethnologisches Museum, Berlin, Germany",Ica,12,2,2,0,290.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0120,QU0117,UR1106;AS106,"Ethnologisches Museum, Berlin, Germany",Marquez,49,11,11,0,10184.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0121,QU0118,UR1107;AS107,"Ethnologisches Museum, Berlin, Germany",Marquez,29,4,8,0,2426.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0122,QU0119,UR1108;AS108,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,34,11,17,0,72.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0123,QU0120,UR1109;AS109,"Ethnologisches Museum, Berlin, Germany",Ica,287,61,69,0,27754.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0124,QU0121,AS110,"Ethnologisches Museum, Berlin, Germany",Pachacamac,20,1,2,0,424.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0125,QU0122,AS111,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,0,3,0,975.0,,,,,,False,menos de 6 grupos,0.972244250594766,6.0,0.4427860696517413,-0.9951673105340105,7.0,True,
+KH0126,QU0123,AS112,"Ethnologisches Museum, Berlin, Germany",Pachacamac,42,41,11,0,10.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0127,QU0124,UR1113;AS113,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,163,52,17,0,6703.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0128,QU0125,UR1114;AS114,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,339,182,4,0,8758.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0129,QU0126,AS115,"Ethnologisches Museum, Berlin, Germany",Ica,48,6,14,7,12045.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0130,QU0127,UR1116;AS116,"Ethnologisches Museum, Berlin, Germany",Ica,13,1,2,0,556.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0132,QU0129,UR1118;AS118,"Ethnologisches Museum, Berlin, Germany",Pachacamac,15,4,3,0,5566.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0133,QU0130,UR1119;AS119,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,1,1,0,105087.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0134,QU0131,UR1120;AS120,"Ethnologisches Museum, Berlin, Germany",Ica,32,0,4,0,292175.0,,,,,,False,menos de 6 grupos,0.18712672114909842,7.0,0.9701492537313433,1.8517784592271336,32.0,True,
+KH0135,QU0132,UR1121;AS121,"Ethnologisches Museum, Berlin, Germany",Pachacamac,280,260,80,0,120.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0136,QU0133,AS122,"Ethnologisches Museum, Berlin, Germany",Lima,8,0,4,0,833.0,,,,,,False,menos de 6 grupos,0.696872563458373,6.0,0.44776119402985076,-0.8690505549019784,8.0,True,
+KH0137,QU0134,UR1123;AS123,"Ethnologisches Museum, Berlin, Germany",Ica,70,12,7,0,15647.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0138,QU0135,UR1124;AS124,"Ethnologisches Museum, Berlin, Germany",Marquez,35,5,7,0,1336.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0139,QU0136,UR1124DETAIL1;AS124DETAIL1,"Ethnologisches Museum, Berlin, Germany",Marquez,23,0,4,0,19585.0,,,,,,False,menos de 6 grupos,0.23243909050951572,6.0,0.6119402985074627,0.3530006177834941,23.0,True,
+KH0140,QU0137,AS125,"Ethnologisches Museum, Berlin, Germany",Pachacamac,16,1,5,0,48362.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0141,QU0138,UR1126;AS126,"Ethnologisches Museum, Berlin, Germany",Ica,104,13,25,0,2875.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0142,QU0139,AS127;UR1127,"Ethnologisches Museum, Berlin, Germany",Nazca,6,1,2,0,350.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0143,QU0140,AS128,"Ethnologisches Museum, Berlin, Germany",Nazca,269,139,23,0,11788.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0144,QU0141,AS129,"Ethnologisches Museum, Berlin, Germany",Ica,14,0,2,0,26807.0,,,,,,False,menos de 6 grupos,0.16346322836895574,6.0,0.6268656716417911,0.4396804080017298,14.0,True,
+KH0145,QU0142,UR1130;AS130,"Ethnologisches Museum, Berlin, Germany",near Lima,16,2,2,0,71.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0147,QU0143,UR1131;AS131,"Ethnologisches Museum, Berlin, Germany",Pachacamac,146,22,18,0,6646.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0148,QU0144,AS132,"Ethnologisches Museum, Berlin, Germany",Marquez,11,5,2,0,220.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0149,QU0145,AS133,"Ethnologisches Museum, Berlin, Germany",Marquez,47,12,10,0,2438.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0150,QU0146,AS134,"Ethnologisches Museum, Berlin, Germany",Pachacamac,13,5,6,0,239.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0151,QU0147,UR1135;AS135,"Ethnologisches Museum, Berlin, Germany",Ica,22,2,3,0,1961.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0152,QU0148,UR1136;AS136,"Ethnologisches Museum, Berlin, Germany",Nazca,181,19,21,0,5258.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0153,QU0149,AS137,"Ethnologisches Museum, Berlin, Germany",Chuquitanta,4,0,2,0,114.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0154,QU0150,UR1138;AS138,"Ethnologisches Museum, Berlin, Germany",Ica,35,0,5,0,4354.0,,,,,,False,menos de 6 grupos,0.11444388144093112,6.0,0.8656716417910447,1.1274882525992103,35.0,True,
+KH0155,QU0151,AS139,"Ethnologisches Museum, Berlin, Germany",Pachacamac,13,3,3,0,3987.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0158,QU0154,AS142,"Ethnologisches Museum, Berlin, Germany",Ica,12,1,2,0,127.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0160,QU0156,UR1144;AS144,"Ethnologisches Museum, Berlin, Germany",Pachacamac,62,6,17,0,8148.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0161,QU0157,UR1145;AS145,"Ethnologisches Museum, Berlin, Germany",Pachacamac,88,15,9,0,19077.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0162,QU0158,UR1146;AS146;N010,"Ethnologisches Museum, Berlin, Germany",Ica,110,15,5,0,624.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0165,QU0161,UR1149;AS149,"Ethnologisches Museum, Berlin, Germany",Ocucaje,112,6,25,0,162446.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0166,QU0162,UR1150;AS150,"Ethnologisches Museum, Berlin, Germany",Ica,27,1,4,0,2118.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0167,QU0163,UR1151;AS151,"Ethnologisches Museum, Berlin, Germany",Pachacamac,23,5,4,0,146.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0168,QU0164,UR1152;AS152,"Ethnologisches Museum, Berlin, Germany",Ica,80,11,24,0,12286.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0169,QU0165,AS153,"Ethnologisches Museum, Berlin, Germany",,21,1,3,0,187.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0170,QU0166,UR1154;AS154,"Ethnologisches Museum, Berlin, Germany",near Lima,3,0,2,0,48.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0171,QU0167,AS155,"Ethnologisches Museum, Berlin, Germany",near Lima,6,0,2,0,30.0,,,,,,False,menos de 6 grupos,0.23573883161512027,6.0,0.06965174129353234,-1.8475467574029223,6.0,True,
+KH0172,QU0168,AS156,"Ethnologisches Museum, Berlin, Germany",Pachacamac,65,4,32,0,3846.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0173,QU0169,AS157,"Ethnologisches Museum, Berlin, Germany",,18,7,5,0,61.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0174,QU0170,AS158,"Ethnologisches Museum, Berlin, Germany",Pachacamac,18,6,2,0,149.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0176,QU0172,AS160,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,23,4,4,0,211.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0177,QU0173,UR1161;AS161,"Ethnologisches Museum, Berlin, Germany",Ica,8,0,1,0,200.0,,,,,,False,menos de 6 grupos,0.4845360824742268,6.0,1.0,2.0199264463060262,8.0,True,
+KH0178,QU0174,UR1162A;AS162,"Ethnologisches Museum, Berlin, Germany",Ica,16,1,4,0,73.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0179,QU0174,UR1162A;AS162,"Ethnologisches Museum, Berlin, Germany",Ica,5,1,1,0,419.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0180,QU0175,UR1163;AS163,"Ethnologisches Museum, Berlin, Germany",Pachacamac,26,4,4,0,269.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0181,QU0176,AS164,"Ethnologisches Museum, Berlin, Germany",Ica,22,0,4,0,325.0,,,,,,False,menos de 6 grupos,0.06661675960583607,7.0,0.10945273631840796,-1.4206642727435865,22.0,True,
+KH0182,QU0177,UR1165;AS165,"Ethnologisches Museum, Berlin, Germany",Pachacamac,19,6,6,0,444.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0183,QU0178,UR1166;AS166,"Ethnologisches Museum, Berlin, Germany",Ica,222,155,21,0,981.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0184,QU0179,UR1167;AS167;N015,"Ethnologisches Museum, Berlin, Germany",Pachacamac,9,1,1,0,1275.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0185,QU0180,AS168,"Ethnologisches Museum, Berlin, Germany",,18,1,9,0,755.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0186,QU0181,AS169,"Ethnologisches Museum, Berlin, Germany",,30,2,9,0,86.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0187,QU0182,AS170,"Ethnologisches Museum, Berlin, Germany",Pachacamac,101,42,17,0,33659.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0189,QU0184,AS172,"Ethnologisches Museum, Berlin, Germany",Pachacamac,32,1,12,0,51114.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0190,QU0185,AS173,"Ethnologisches Museum, Berlin, Germany",Between Ica and Pisco,13,0,3,0,249.0,,,,,,False,menos de 6 grupos,0.17389144205688734,6.0,0.0945273631840796,-1.4735273968119371,13.0,True,
+KH0192,QU0187,UR1175;AS175,"Ethnologisches Museum, Berlin, Germany",Pachacamac,224,39,45,0,9685.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0193,QU0188,UR1176;AS176,"Ethnologisches Museum, Berlin, Germany",Nazca,219,128,26,0,5451.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0195,QU0190,AS178,"Ethnologisches Museum, Berlin, Germany",near Lima,29,2,8,0,759.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0196,QU0191,UR1179;AS179,"Ethnologisches Museum, Berlin, Germany",Ica,27,6,10,0,23333.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0197,QU0192,UR1180;AS180,"Ethnologisches Museum, Berlin, Germany",Ica,27,2,3,0,23461.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0198,QU0193,AS181;UR236,"Ethnologisches Museum, Berlin, Germany",,41,4,17,0,6407.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0199,QU0194,AS182,"Ethnologisches Museum, Berlin, Germany",,5,0,1,0,36.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0200,QU0194,AS182,"Ethnologisches Museum, Berlin, Germany",,1,0,1,0,220.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0201,QU0195,AS183,"Ethnologisches Museum, Berlin, Germany",,4,0,2,0,200.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0203,QU0197,AS185,"Ethnologisches Museum, Berlin, Germany",,23,0,5,0,564.0,,,,,,False,menos de 6 grupos,0.3170285881406741,6.0,0.1890547263681592,-0.6580456891969712,23.0,True,
+KH0204,QU0198,AS186,"Ethnologisches Museum, Berlin, Germany",,32,8,7,0,146.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0205,QU0199,AS187,"Ethnologisches Museum, Berlin, Germany",Pachacamac,3,0,1,0,302.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0206,QU0200,AS188,"Ethnologisches Museum, Berlin, Germany",Pachacamac,12,1,2,0,593.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0207,QU0201,AS189,"Ethnologisches Museum, Berlin, Germany",Pachacamac,23,3,5,0,227.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0208,QU0202,AS190,"American Museum of Natural History, New York, NY, USA",Ica,101,101,1,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0209,QU0203,AS191,"American Museum of Natural History, New York, NY, USA",Ica,7,1,2,0,64.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0210,QU0204,AS192,"American Museum of Natural History, New York, NY, USA",Ica,10,0,1,0,255.0,,,,,,False,menos de 6 grupos,0.4749949464321811,6.0,0.3383084577114428,-0.8421961377188366,10.0,True,
+KH0211,QU0205,AS193,"American Museum of Natural History, New York, NY, USA",Ica,8,1,1,0,18.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0212,QU0206,AS194,"American Museum of Natural History, New York, NY, USA",Ica,2,1,2,0,120.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0213,QU0207,AS195,"American Museum of Natural History, New York, NY, USA",Ica,1,0,1,0,120.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0214,QU0208,AS196,"American Museum of Natural History, New York, NY, USA",Ica,5,0,1,0,243.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0215,QU0209,AS197,"American Museum of Natural History, New York, NY, USA",Ica,9,0,1,0,12602.0,,,,,,False,menos de 6 grupos,0.4963735096867295,6.0,0.2885572139303483,-1.0437033997884069,9.0,True,
+KH0216,QU0210,AS198,"American Museum of Natural History, New York, NY, USA",,19,0,2,0,70.0,,,,,,False,menos de 6 grupos,0.09845368137324448,7.0,0.7313432835820896,0.670029724565908,19.0,True,
+KH0217,QU0211,AS199,"American Museum of Natural History, New York, NY, USA",,73,6,12,11,4503.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0219,QU0213,AS201,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",Ica,10,0,3,0,89.0,,,,,,False,menos de 6 grupos,0.22483493571180357,6.0,0.7960199004975125,0.767691343293062,10.0,True,
+KH0220,QU0214,AS202,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,30,22,14,0,18.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0221,QU0215,AS203,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,37,25,10,0,42.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0222,QU0216,AS204,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",Ica,12,6,6,0,6.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0223,QU0217,AS205,"Phoebe A. Hearst Museum of Anthropology, Berkeley, CA, USA",,10,1,2,0,19.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0224,QU0218,AS206,"Fowler Museum, UCLA, Los Angeles, CA, USA",,30,8,6,0,1138.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0225,QU0219,AS207A,"Museum of Science, Buffalo, NY, USA",,201,66,33,9,1359.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0226,QU0220,AS207B,"Museum of Science, Buffalo, NY, USA",,17,4,1,0,140.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0227,QU0221,AS207C,"Museum of Science, Buffalo, NY, USA",,14,2,3,0,90.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0228,QU0222,AS208;UR083,"Weltmuseum Wien, Vienna, Austria","Huaura Valley, near Lima, on Santa Rosalia Hacienda",168,38,16,0,1553.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0229,QU0223,AS209,"Royal Ontario Museum, Toronto, Ontario, Canada",,56,1,7,0,52522.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0230,QU0224,AS210,"Field Museum, Chicago, IL, USA",,30,4,5,0,395.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0231,QU0225,AS211,"Náprstek Museum, Prague, Czech Republic",,50,10,3,0,281.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0232,QU0226,AS212,"Joslyn Art Museum, Omaha, NE, USA",,65,1,12,1,696.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0233,QU0227,AS213,"Leo J. Harris, St. Paul, MN, USA",,18,1,1,0,186.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0236,QU0229,AS215,"Hood Museum of Art, Hanover, NH, USA",Nazca,2,1,1,0,1.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0237,QU0230,UR001,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,406,228,47,1,75787.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0238,QU0231,UR002,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,72,3,10,0,34756.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0239,QU0232,UR003,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,281,143,15,0,263.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0240,QU0233,UR004,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,472,137,70,3,11161.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0241,QU0234,UR005,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,49,13,4,0,1486.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0242,QU0235,UR006,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,570,264,62,1,1050.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0243,QU0236,UR007,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,45,16,16,0,52.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0244,QU0237,UR008,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,6,0,2,0,502.0,,,,,,False,menos de 6 grupos,0.4969400747525363,6.0,0.029850746268656716,-2.138139054956817,6.0,True,
+KH0245,QU0238,UR009,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,149,58,21,0,390.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0246,QU0239,UR010,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,159,17,30,0,2930.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0247,QU0240,UR011,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,176,44,24,0,235373.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0248,QU0241,UR012,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,50,11,12,0,2019.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0249,QU0242,UR013,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,24,8,7,0,451.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0250,QU0243,UR014,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,23,10,10,0,224.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0251,QU0244,UR015,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,65,9,11,0,27438.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0252,QU0245,UR016,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,222,59,7,0,2292.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0253,QU0246,UR017,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,95,18,26,1,1161.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0254,QU0247,UR018,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,31,4,8,0,26473.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0255,QU0248,UR019,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,13,7,4,0,78.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0256,QU0249,UR020,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,24,2,9,0,25545.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0257,QU0250,UR021,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,136,17,23,0,465.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0258,QU0251,UR022,"Centro Mallqui, Museo Leymebamba, Leymebamba, Peru",Leymebamba,266,102,31,0,6418.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0259,QU0252,UR023,"Museum Fünf Kontinente, Munich, Germany",Atarco,10,1,2,0,20.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0260,QU0253,UR024,"Museum Fünf Kontinente, Munich, Germany",Atarco,10,1,2,0,23.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0261,QU0254,UR026,"Museum Fünf Kontinente, Munich, Germany",,46,18,7,0,3933.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0262,QU0255,UR027,"Museum Fünf Kontinente, Munich, Germany",Atarco,14,1,4,0,16.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0263,QU0256,UR028,"Museum Fünf Kontinente, Munich, Germany",Atarco,76,19,8,0,256.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0264,QU0257,UR029,"Museum Fünf Kontinente, Munich, Germany",Atarco,35,4,7,0,64.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0265,QU0258,UR032,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",,38,7,10,0,2045.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0266,QU0259,UR033,"Phoebe Hearst Museum of Anthropology, Berkeley, CA, USA",,7,0,1,0,220.0,,,,,,False,menos de 6 grupos,0.2539831302717901,6.0,1.0,1.2861960660231444,7.0,True,
+KH0267,QU0260,UR034,"Museo de la Nación, Lima, Peru",,87,9,38,0,2593.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0269,QU0262,UR037,"Museo Amano, Lima, Peru",,167,22,28,0,577.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0270,QU0263,UR038,"Museo Amano, Lima, Peru",,39,9,4,0,22112.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0272,QU0264,UR040,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",Nazca,33,24,4,0,45.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0273,QU0265,UR041,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,43,7,9,0,267.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0274,QU0266,UR042,"Peabody Museum of Archaeology and Ethnology, Cambridge, MA, USA",,25,4,6,0,980.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0275,QU0267,UR045,"Museo Larco, Lima, Peru",,123,45,36,2,356.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0276,QU0268,UR046,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",76,71,7,0,976.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0278,QU0270,UR048,"Museo Larco, Lima, Peru","Pueblo Libre, Lima, Peru",45,6,13,1,340.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0279,QU0271,UR049,"Museo Larco, Lima, Peru",,238,101,29,0,19866.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0283,QU0272,UR053A,"Banco Central de Reserva del Perú, Lima, Peru",,49,1,3,0,36346.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0284,QU0273,UR053B,"Banco Central de Reserva del Perú, Lima, Peru",,36,0,1,0,1000.0,,,,,,False,menos de 6 grupos,0.02931082423038732,7.0,0.07960199004975124,-1.475306829545778,36.0,True,
+KH0285,QU0274,UR053C,"Banco Central de Reserva del Perú, Lima, Peru",,61,0,1,0,1415.0,,,,,,False,menos de 6 grupos,0.029273530516069454,7.0,0.24875621890547264,-0.7681117425056285,61.0,True,
+KH0286,QU0275,UR053D,"Banco Central de Reserva del Perú, Lima, Peru",,72,0,2,0,4181.0,,,,,,False,menos de 6 grupos,0.04347354379285776,6.0,0.572139303482587,0.12717546951116035,72.0,True,
+KH0287,QU0276,UR053E,"Banco Central de Reserva del Perú, Lima, Peru",,70,0,4,0,1032.0,,,,,,False,menos de 6 grupos,0.03470859025580624,7.0,0.26865671641791045,-0.7454384801209789,70.0,True,
+KH0290,QU0277,UR056A,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,28,4,5,0,226.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0291,QU0278,UR056B,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,38,9,8,0,350.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0292,QU0279,UR056C,"Rijksmuseum voor Volkenkunde, Leiden, Netherlands",,24,7,5,0,179.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0293,QU0280,UR057,"Museum Fünf Kontinente, Munich, Germany",Atarco,21,0,4,0,102.0,,,,,,False,menos de 6 grupos,0.12239811515470139,7.0,0.16417910447761194,-1.0941450878118708,21.0,True,
+KH0294,QU0281,UR058A,"Museo Arqueológico San Miguel de Azapa, Arica, Chile","Playa Miller #6, Arica, Chile",58,17,9,0,81.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0295,QU0282,UR058B,"Museo Arqueológico San Miguel de Azapa, Arica, Chile",,48,34,12,0,85.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0296,QU0283,UR059,"Lowe Art Museum, Miami, FL, USA",,133,36,8,0,1302.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0297,QU0284,UR060,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,112,29,22,0,169.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0298,QU0285,UR061,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,41,10,10,0,1182.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0299,QU0286,UR062,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,22,1,6,0,3242.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0300,QU0287,UR063,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,111,54,8,0,1439.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0301,QU0288,UR064,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,71,24,7,0,3475.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0302,QU0289,UR065,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,6,2,1,0,10.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0303,QU0290,UR066,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,13,6,0,3335.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0304,QU0291,UR067,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,14,4,0,3485.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0305,QU0292,UR068,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,73,22,17,0,3501.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0306,QU0293,UR069,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,32,9,5,0,519.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0307,QU0294,UR070,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,26,26,7,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0308,QU0295,UR071,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,26,26,4,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0309,QU0296,UR072,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,61,2,15,0,468.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0310,QU0297,UR073,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,74,38,16,0,1139.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0311,QU0298,UR074,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,66,8,20,0,758.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0312,QU0299,UR075,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,13,1,12,0,42.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0313,QU0300,UR076,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,24,0,5,0,83.0,,,,,,False,menos de 6 grupos,0.10160228543038133,6.0,0.7960199004975125,0.8242110843561778,24.0,True,
+KH0314,QU0301,UR077,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Puruchuco,12,9,6,0,1006.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0315,QU0302,UR078,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,11,4,1,0,249.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0316,QU0303,UR079,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,30,5,7,0,236.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0317,QU0304,UR080,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,14,7,8,0,47.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0318,QU0305,UR081,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,6,4,4,0,6.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0319,QU0306,UR082,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",Huaquerones,44,44,6,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0320,QU0307,UR084,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",6,2,6,0,8.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0321,QU0308,UR085,"Biblioteca Museo Temple Radicati, Lima, Peru",,152,9,16,0,51405.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0322,QU0309,UR086,"Biblioteca Museo Temple Radicati, Lima, Peru",,107,14,23,0,3776.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0323,QU0310,UR087,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,306,40,56,0,1111.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0324,QU0311,UR088,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,54,7,1,0,2022.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0325,QU0312,UR089,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,206,36,9,0,2384.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0326,QU0313,UR090,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,108,2,4,0,14953.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0327,QU0314,UR091,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,90,36,3,0,852.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0328,QU0315,UR092,"Biblioteca Museo Temple Radicati, Lima, Peru",Santa,60,11,1,0,175.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0329,QU0316,UR093,"Biblioteca Museo Temple Radicati, Lima, Peru",,223,59,12,0,603.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0330,QU0317,UR094,"Biblioteca Museo Temple Radicati, Lima, Peru",,25,5,7,0,9063.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0331,QU0318,UR095,"Biblioteca Museo Temple Radicati, Lima, Peru",,26,2,6,0,1671.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0332,QU0319,UR096,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,1,3,0,112.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0333,QU0320,UR097,"Biblioteca Museo Temple Radicati, Lima, Peru",,81,49,10,0,318.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0334,QU0321,UR098,"Biblioteca Museo Temple Radicati, Lima, Peru",,5,3,2,0,19.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0335,QU0322,UR099,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,0,2,0,92.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0336,QU0323,UR100,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,1,2,0,49.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0337,QU0324,UR101,"Biblioteca Museo Temple Radicati, Lima, Peru",,3,0,1,0,157.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0338,QU0325,UR102,"Biblioteca Museo Temple Radicati, Lima, Peru",,63,19,12,0,408.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0340,QU0326,UR104,"Biblioteca Museo Temple Radicati, Lima, Peru",,16,2,1,0,249.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0341,QU0327,UR105,"Biblioteca Museo Temple Radicati, Lima, Peru",,4,0,3,0,4439.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0342,QU0328,UR106,"Biblioteca Museo Temple Radicati, Lima, Peru",,7,0,1,0,137.0,,,,,,False,menos de 6 grupos,0.22906162991948226,6.0,0.2736318407960199,-0.6747353221107559,7.0,True,
+KH0344,QU0330,UR108,"Biblioteca Museo Temple Radicati, Lima, Peru",,7,1,1,0,1693.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0345,QU0331,UR109,"Biblioteca Museo Temple Radicati, Lima, Peru",,10,8,2,0,62.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0347,QU0332,UR111,"Biblioteca Museo Temple Radicati, Lima, Peru",,149,84,9,0,1196.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0349,QU0333,UR113,"Världskulturmuseet, Gothenburg, Sweden",Nazca,332,64,31,0,9146.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0350,QU0334,UR114,"Världskulturmuseet, Gothenburg, Sweden",Nazca,219,134,16,0,374.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0351,QU0335,UR115;UR126,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,29,18,4,0,140.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0352,QU0336,UR116A,"Världskulturmuseet, Gothenburg, Sweden",,80,23,8,0,349.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0353,QU0337,UR116B,"Världskulturmuseet, Gothenburg, Sweden",,22,9,2,0,99.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0354,QU0338,UR117A,"Världskulturmuseet, Gothenburg, Sweden",Paracas,13,5,7,0,17.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0355,QU0339,UR117B,"Världskulturmuseet, Gothenburg, Sweden",Paracas,11,2,4,0,27.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0356,QU0340,UR117C,"Världskulturmuseet, Gothenburg, Sweden",Paracas,9,2,6,0,29.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0357,QU0341,UR117D,"Världskulturmuseet, Gothenburg, Sweden",Paracas,24,2,6,0,168.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0358,QU0342,UR118,"Världskulturmuseet, Gothenburg, Sweden",Paracas,145,3,24,21,12487.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0359,QU0343,UR119,"Världskulturmuseet, Gothenburg, Sweden",Paracas,173,21,49,0,14725.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0360,QU0344,UR120,"Världskulturmuseet, Gothenburg, Sweden",Huacho,69,25,8,0,1392.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0361,QU0345,UR121,"Världskulturmuseet, Gothenburg, Sweden",Nazca,23,7,5,0,1112.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0362,QU0346,UR122,"Världskulturmuseet, Gothenburg, Sweden",Nazca,72,21,4,0,86434.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0363,QU0347,UR123,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,61,16,8,0,1160.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0364,QU0348,UR124,"Världskulturmuseet, Gothenburg, Sweden",Pachacamac,43,34,5,0,739.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0365,QU0349,UR125,"Världskulturmuseet, Gothenburg, Sweden",Paracas,8,0,2,0,201.0,,,,,,False,menos de 6 grupos,0.23095860901677182,6.0,0.900497512437811,1.1365357745640723,8.0,True,
+KH0366,QU0350,UR127,"Världskulturmuseet, Gothenburg, Sweden",,22,7,4,0,179.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0367,QU0351,UR128,"Världskulturmuseet, Gothenburg, Sweden",,41,26,6,0,445.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0368,QU0352,UR129,"Världskulturmuseet, Gothenburg, Sweden",,14,3,2,0,6405.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0369,QU0353,UR130,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",59,28,7,0,1050.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0370,QU0354,UR131A,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,56,16,9,0,5914.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0371,QU0355,UR131B,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,66,24,12,0,5870.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0372,QU0356,UR131C,"Museo Chileno de Arte Precolombino, Santiago, Chile",Lluta Valley,59,21,10,0,4588.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0373,QU0357,UR132,"Museo Chileno de Arte Precolombino, Santiago, Chile","Playa Miller #6, Arica, Chile",9,1,1,0,104.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0374,QU0358,UR134,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",12,1,1,0,11.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0375,QU0359,UR135,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",5,1,2,0,34.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0376,QU0360,UR136,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",2,0,2,0,118.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0377,QU0361,UR137,"Lowe Art Museum, Miami, FL, USA","Chancay, Central Coast",21,2,3,0,317.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0378,QU0362,UR138,"Lowe Art Museum, Miami, FL, USA",Cuzco,22,11,4,0,1869.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0379,QU0363,UR139,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,102,81,7,0,489.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0380,QU0364,UR140,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,38,14,4,0,38.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0381,QU0365,UR141,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,24,4,3,2,1216.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0382,QU0366,UR142,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,21,3,1,0,6051.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0383,QU0367,UR143,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,22,4,2,0,5216.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0384,QU0368,UR144,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Pisco,96,0,1,0,826.0,,,,,,False,menos de 6 grupos,0.028204505507452682,7.0,0.12437810945273632,-1.32031916969118,96.0,True,
+KH0386,QU0370,UR146,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Donation from the collection Belli,46,13,21,0,6814.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0387,QU0371,UR147,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,43,22,11,0,10798.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0388,QU0372,UR148,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,7,2,3,0,38.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0389,QU0373,UR149,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,148,48,37,2,6695.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0390,QU0374,UR150,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,17,0,2,0,279.0,,,,,,False,menos de 6 grupos,0.16709556402672335,7.0,0.8557213930348259,1.1058579340218033,17.0,True,
+KH0391,QU0375,UR151,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,12,1,2,0,2130.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0392,QU0376,UR152,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Hacienda Ullujalla y Callengo,24,9,9,0,2444.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0393,QU0377,UR153,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,51,18,13,0,13884.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0394,QU0378,UR154,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,20,2,2,0,3696.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0395,QU0379,UR155,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,30,10,4,0,446.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0396,QU0380,UR156,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,5,2,2,0,19.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0397,QU0381,UR157,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,10,0,1,0,64.0,,,,,,False,menos de 6 grupos,0.17364690721649484,6.0,0.4129353233830846,-0.13106455336970277,10.0,True,
+KH0398,QU0382,UR158,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,24,24,15,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0399,QU0383,UR159,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Tambo Colorado,5,2,1,0,20.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0400,QU0384,UR160,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,18,0,2,0,256.0,,,,,,False,menos de 6 grupos,0.15431701030927836,6.0,0.6915422885572139,0.5874878037875026,18.0,True,
+KH0401,QU0385,UR161,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,15,5,2,0,75620.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0402,QU0386,UR162,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",Valle de Ica Hacienda Callango Ocucaje,17,3,4,0,28410.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0403,QU0387,UR164,"Museo Regional de Ica Adolfo Bermúdez Jenkins, Ica, Peru",,7,0,1,0,13354.0,,,,,,False,menos de 6 grupos,0.4943095933262206,6.0,0.26865671641791045,-0.7538919789217702,7.0,True,
+KH0404,QU0388,UR165,"Museo de Sitio Arturo Jiménez Borja – Puruchuco, Lima, Peru",La Molina,85,39,18,0,668264.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0405,QU0389,UR166,"American Museum of Natural History, New York, NY, USA","Huando, Chancay, Peru (Gaffron Collection)",30,2,12,0,7340.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0406,QU0390,UR167,"American Museum of Natural History, New York, NY, USA",Ica,37,14,4,0,105.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0407,QU0391,UR168,"American Museum of Natural History, New York, NY, USA",Ica,17,3,6,0,182.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0409,QU0393,UR170,"American Museum of Natural History, New York, NY, USA",,68,18,7,0,354.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0410,QU0394,UR171,"American Museum of Natural History, New York, NY, USA",,40,30,10,0,78.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0411,QU0395,UR172,"American Museum of Natural History, New York, NY, USA",,28,5,7,0,312.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0412,QU0396,UR173,"American Museum of Natural History, New York, NY, USA",,7,0,4,0,109.0,,,,,,False,menos de 6 grupos,0.299820296982881,6.0,0.26865671641791045,-0.5970161855424865,7.0,True,
+KH0413,QU0397,UR174,"American Museum of Natural History, New York, NY, USA",,8,0,1,0,287.0,,,,,,False,menos de 6 grupos,0.4742986457846905,6.0,0.5621890547263682,-0.22088778176848445,8.0,True,
+KH0414,QU0398,UR175,"American Museum of Natural History, New York, NY, USA",,6,1,2,0,67.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0415,QU0400,UR177,"American Museum of Natural History, New York, NY, USA",Chuquitanta,31,3,1,0,307.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0416,QU0401,UR178,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,14,0,1,0,57.0,,,,,,False,menos de 6 grupos,0.06330258636281431,6.0,0.13930348258706468,-2.2228908476858122,14.0,True,
+KH0417,QU0402,UR179,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,18,18,1,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0418,QU0403,UR180,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,12,10,1,0,6.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0419,QU0404,UR181,"American Museum of Natural History, New York, NY, USA",Cajamarquilla,8,0,1,0,27.0,,,,,,False,menos de 6 grupos,0.18633066055746467,6.0,0.3582089552238806,-0.3692597437489977,8.0,True,
+KH0420,QU0405,UR182,"American Museum of Natural History, New York, NY, USA",Chuquitanta,30,6,7,0,3024.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0421,QU0406,UR183,"American Museum of Natural History, New York, NY, USA","Chancay, Central Coast",33,3,4,0,24534.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0422,QU0407,UR184,"American Museum of Natural History, New York, NY, USA",,21,2,8,0,319.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0423,QU0408,UR185,"American Museum of Natural History, New York, NY, USA",,4,4,4,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0424,QU0409,UR186,"American Museum of Natural History, New York, NY, USA","Hda. Huando, Chancay",58,13,17,0,2221.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0425,QU0410,UR187,"American Museum of Natural History, New York, NY, USA","Ica Valley, near Callango",54,1,6,0,46522.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0426,QU0411,UR188,"Musée du quai Branly - Jacques Chirac, Paris, France",,64,10,16,0,1017943.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0427,QU0412,UR189,"Musée du quai Branly - Jacques Chirac, Paris, France",,49,5,6,0,1055.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0428,QU0413,UR190,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",395,55,22,0,4083.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0429,QU0414,UR191,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",23,11,3,0,220.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0430,QU0415,UR192,"Musée du quai Branly - Jacques Chirac, Paris, France","Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",59,32,7,0,702.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0431,QU0416,UR193,"Ethnologisches Museum, Berlin, Germany","Peru, Fundort: Pachacmac",99,4,6,0,3040.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0432,QU0417,UR194,"Ethnologisches Museum, Berlin, Germany",Ica,35,1,4,0,743.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0433,QU0418,UR195,"Ethnologisches Museum, Berlin, Germany",Huacho,134,29,44,0,881.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0434,QU0419,UR196,"Ethnologisches Museum, Berlin, Germany",Pachacamac,78,32,8,0,359.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0435,QU0420,UR197,"Ethnologisches Museum, Berlin, Germany",Pachacamac,216,59,21,0,23155.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0436,QU0421,UR198,"Ethnologisches Museum, Berlin, Germany","Santa Clara, Nazca",257,61,40,0,966.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0437,QU0422,UR199,"Ethnologisches Museum, Berlin, Germany",Pachacamac,126,28,28,0,1627.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0438,QU0423,UR200,"Ethnologisches Museum, Berlin, Germany",Pachacamac,86,20,14,0,43125.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0439,QU0424,UR201,"Ethnologisches Museum, Berlin, Germany",Pachacamac,110,28,18,0,71252.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0440,QU0425,UR202,"Ethnologisches Museum, Berlin, Germany",Pachacamac,77,19,9,0,4225.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0441,QU0426,UR203,"Ethnologisches Museum, Berlin, Germany",,113,12,12,0,1836.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0442,QU0427,UR204,"Ethnologisches Museum, Berlin, Germany",,30,4,16,0,544.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0443,QU0428,UR205,"Ethnologisches Museum, Berlin, Germany",,21,2,9,0,166.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0444,QU0429,UR206,"Ethnologisches Museum, Berlin, Germany",,8,0,1,0,235.0,,,,,,False,menos de 6 grupos,0.6504935292827375,6.0,1.0,2.2385668639221463,8.0,True,
+KH0445,QU0430,UR207,"Ethnologisches Museum, Berlin, Germany",,117,26,11,0,9279.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0446,QU0431,UR208,"Ethnologisches Museum, Berlin, Germany",Pachacamac,148,47,32,0,6388.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0447,QU0432,UR209,"Ethnologisches Museum, Berlin, Germany",Pisco,71,29,10,0,589.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0448,QU0433,UR210,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,70,44,7,0,1719.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0449,QU0434,UR211,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,95,12,19,0,9381.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0450,QU0435,UR212,"Ethnologisches Museum, Berlin, Germany",Pachacamac,195,34,16,0,6511.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0451,QU0436,UR213,"Ethnologisches Museum, Berlin, Germany",Pachacamac,102,20,9,0,6301.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0452,QU0437,UR214,"Ethnologisches Museum, Berlin, Germany",Pachacamac,17,2,6,0,73.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0453,QU0438,UR215,"Ethnologisches Museum, Berlin, Germany",,137,24,3,0,773.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0454,QU0439,UR216,"Ethnologisches Museum, Berlin, Germany",Pachacamac,32,32,2,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0455,QU0440,UR217,"Ethnologisches Museum, Berlin, Germany",Ocucaje,87,27,5,0,10723.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0456,QU0441,UR218,"Ethnologisches Museum, Berlin, Germany",Pachacamac,62,0,5,0,8810.0,,,,,,False,menos de 6 grupos,0.09887545783259413,6.0,0.7910447761194029,0.8289354015916794,62.0,True,
+KH0457,QU0442,UR219,"Ethnologisches Museum, Berlin, Germany",Ica,65,7,4,0,4260.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0458,QU0443,UR220,"Ethnologisches Museum, Berlin, Germany",Ica,9,1,2,0,187.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0459,QU0444,UR221,"Ethnologisches Museum, Berlin, Germany",Ica,10,2,2,0,705.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0460,QU0445,UR222,"Ethnologisches Museum, Berlin, Germany",Ica,44,5,10,0,562.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0461,QU0446,UR223,"Ethnologisches Museum, Berlin, Germany",Ica,80,9,9,0,1667.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0462,QU0447,UR225,"Ethnologisches Museum, Berlin, Germany",,23,3,2,0,430.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0463,QU0448,UR226,"Ethnologisches Museum, Berlin, Germany",Pachacamac,36,4,13,0,10773.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0464,QU0449,UR227,"Ethnologisches Museum, Berlin, Germany",Pisco,24,7,13,0,690.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0465,QU0450,UR228,"Ethnologisches Museum, Berlin, Germany",Pisco,75,31,39,0,1673.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0466,QU0451,UR229,"Ethnologisches Museum, Berlin, Germany",Ica,189,92,18,0,3123.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0467,QU0452,UR230,"Ethnologisches Museum, Berlin, Germany",Pachacamac,36,7,7,0,753.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0468,QU0453,UR231,"Ethnologisches Museum, Berlin, Germany",Ica/Pisco,864,638,80,0,26237.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0469,QU0454,UR232,"Ethnologisches Museum, Berlin, Germany",Huacho,125,49,21,0,2578.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0470,QU0455,UR233,"Ethnologisches Museum, Berlin, Germany",Huacho,126,36,24,0,4813.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0471,QU0456,UR234,"Ethnologisches Museum, Berlin, Germany",,98,26,14,0,65043.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0472,QU0457,UR235,"Ethnologisches Museum, Berlin, Germany",,130,20,18,0,7088.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0473,QU0458,UR237,"Ethnologisches Museum, Berlin, Germany",,30,4,13,0,2852.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0474,QU0459,UR238,"Ethnologisches Museum, Berlin, Germany",Ica,38,9,6,0,1269.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0475,QU0460,UR239,"Ethnologisches Museum, Berlin, Germany",,50,30,4,0,708.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0476,QU0461,UR240,"Ethnologisches Museum, Berlin, Germany",,67,7,9,0,6554.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0477,QU0462,UR241,"Ethnologisches Museum, Berlin, Germany",,44,12,10,0,295.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0478,QU0463,UR242,"Ethnologisches Museum, Berlin, Germany",Ica,206,29,20,0,2219.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0479,QU0464,UR243,"Ethnologisches Museum, Berlin, Germany",Pachacamac,28,2,10,0,439.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0480,QU0465,UR244,"Ethnologisches Museum, Berlin, Germany",Pachacamac,72,5,11,0,401.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0481,QU0466,UR245,"Ethnologisches Museum, Berlin, Germany",Pachacamac,7,0,2,0,36.0,,,,,,False,menos de 6 grupos,0.3419243986254295,6.0,0.06467661691542288,-2.000066066122428,7.0,True,
+KH0483,QU0468,UR247,"Ethnologisches Museum, Berlin, Germany",Pachacamac,15,0,4,0,76343.0,,,,,,False,menos de 6 grupos,0.5160630853347566,6.0,0.8756218905472637,1.0286274743443002,15.0,True,
+KH0484,QU0469,UR248,"Ethnologisches Museum, Berlin, Germany",Pachacamac,21,2,6,0,43096.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0485,QU0470,UR249,"Ethnologisches Museum, Berlin, Germany",Pachacamac,14,1,4,0,47751.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0486,QU0471,UR250,"Ethnologisches Museum, Berlin, Germany",Ica,19,1,4,0,59.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0487,QU0472,UR251,"GRASSI Museum für Völkerkunde, Leipzig, Germany",,30,15,4,0,158.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0488,QU0473,UR252,"GRASSI Museum für Völkerkunde, Leipzig, Germany",,62,19,6,0,255.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0489,QU0474,UR253,"GRASSI Museum für Völkerkunde, Leipzig, Germany",Pachacamac,59,12,15,2,630.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0490,QU0475,UR254,"GRASSI Museum für Völkerkunde, Leipzig, Germany",Pachacamac,16,7,4,0,145.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0491,QU0476,UR255,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,86,24,28,0,4886.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0492,QU0477,UR256,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,118,19,24,0,24438.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0493,QU0478,UR257,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,10,0,3,0,263246.0,,,,,,False,menos de 6 grupos,0.6005518259703145,6.0,0.22388059701492538,-0.6706015547168485,10.0,True,
+KH0495,QU0480,UR259,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,13,2,1,0,31.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0496,QU0481,UR260,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,24,0,2,0,694.0,,,,,,False,menos de 6 grupos,0.24778710410412413,7.0,0.9651741293532339,1.8070775737692804,24.0,True,
+KH0497,QU0482,UR261,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,12,5,2,0,338.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0498,QU0483,UR262,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,138,40,9,0,25282.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0499,QU0484,UR263,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,236,115,60,0,448.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0500,QU0485,UR264,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,211,63,43,0,4677.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0501,QU0486,UR265,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,14,1,5,0,30.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0502,QU0487,UR266,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,132,42,36,0,93841.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0503,QU0488,UR267A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,82,7,29,0,6412.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0504,QU0489,UR267B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,103,10,26,0,23969.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0505,QU0490,UR268,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,131,19,33,0,556242.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0506,QU0491,UR269,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,289,100,107,0,219464.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0507,QU0492,UR270,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,162,18,25,0,23656.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0508,QU0493,UR271,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,32,0,4,0,8736.0,,,,,,False,menos de 6 grupos,0.2546353989652959,6.0,0.32338308457711445,-0.48733120284836723,32.0,True,
+KH0509,QU0494,UR272,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,173,68,26,0,790.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0510,QU0495,UR273A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,83,61,34,0,9377.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0511,QU0496,UR273B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,114,82,32,0,33828.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0512,QU0497,UR274A,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,93,44,31,0,12335.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0513,QU0498,UR274B,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,101,36,33,0,49698.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0514,QU0499,UR275,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,112,5,26,0,110776.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0515,QU0500,UR276,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,5,0,1,0,69.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0516,QU0501,UR277,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,150,26,19,0,5533.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0517,QU0502,UR278,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,298,30,37,0,68183.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0518,QU0503,UR279,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,12,0,1,0,893.0,,,,,,False,menos de 6 grupos,0.23901825192505285,6.0,0.8955223880597015,1.2579562809097087,12.0,True,
+KH0519,QU0504,UR280,"Complejo arqueológico Inkawasi, Cañete, Lima, Peru",Incahuasi,37,13,6,0,2230.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0520,QU0505,UR282,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Huaca San Pedro, Armatambo",32,5,5,0,181.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0521,QU0506,UR283,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Huaca San Pedro, Armatambo",183,11,16,0,58731.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0522,QU0507,UR284,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",22,1,6,0,379.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0523,QU0508,UR285,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",14,2,1,0,16.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0524,QU0509,UR286,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",6,0,1,0,92.0,,,,,,False,menos de 6 grupos,0.37651277454056475,6.0,0.3681592039800995,-0.6574597564199605,6.0,True,
+KH0525,QU0510,UR287,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",55,18,5,0,30346.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0526,QU0511,UR288,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",29,9,2,0,144.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0527,QU0512,UR289,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",35,10,6,0,90.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0528,QU0513,UR290,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",8,2,2,0,42.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0529,QU0514,UR291A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",166,64,15,0,2330.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0530,QU0515,UR292A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",53,22,10,1,115.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0531,QU0516,UR293,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",4,0,1,0,568.0,,,,,,False,menos de 6 grupos,,,,,,False,menos de 6 cuerdas
+KH0532,QU0517,UR294,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Huaca San Pedro",5,1,1,0,239.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0533,QU0518,PE001,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,14,1,6,0,26390.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0534,QU0519,PE002,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,30,1,2,0,28980.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0535,QU0520,PE003,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,80,19,14,0,4931.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0537,QU0522,PE005,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,21,5,5,0,895.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0538,QU0523,PE006,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,8,2,2,0,1921.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0539,QU0524,PE007,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,24,7,6,0,6718.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0540,QU0525,PE008,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,12,1,1,0,2540.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0541,QU0526,PE009,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,9,1,1,0,471.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0542,QU0527,PE010,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,27,2,3,0,63409.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0543,QU0528,PE011,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,28,8,3,0,10462.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0544,QU0529,PE012,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,51,23,9,0,3355.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0545,QU0530,PE013,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,12,5,2,0,413.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0546,QU0531,PE014,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,59,19,16,0,1102.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0547,QU0532,PE015,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru","Cieneguilla, Valle de Lurin",9,6,3,0,55.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0548,QU0533,PE016,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru","Cieneguilla, Valle de Lurin",4,2,1,0,7.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0549,QU0534,PE017,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,100,21,19,0,3855.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0550,QU0535,PE018,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,28,4,9,0,434.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0551,QU0536,PE019,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,22,12,4,0,31.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0552,QU0537,PE020,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,26,4,5,0,87.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0553,QU0538,PE021,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,8,0,1,0,3494.0,,,,,,False,menos de 6 grupos,1.5945863011111832,6.0,1.0,1.462371550101087,8.0,True,
+KH0554,QU0539,PE022,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,18,0,2,0,314.0,,,,,,False,menos de 6 grupos,0.1503710026922319,6.0,0.03980099502487562,-1.9089043962737178,18.0,True,
+KH0555,QU0540,PE023,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,20,6,4,0,1218.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0556,QU0541,PE024,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,4,1,2,0,1249.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0557,QU0542,PE025,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,55,55,12,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0558,QU0543,PE026,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,17,17,4,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0559,QU0544,PE027,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,53,10,6,0,155164.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0560,QU0545,PE028,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,10,10,1,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0561,QU0546,PE029,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,63,20,13,0,16394.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0562,QU0547,PE030,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,107,5,12,0,52473.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0563,QU0548,PE031,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,43,6,6,0,71.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0564,QU0549,PE032,"Museo de Sitio de Pachacamac, Pachacamac, Lima, Peru",Pachacamac,15,5,4,0,149.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0565,QU0550,PE033,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Ullujaya, Ocucaje, Ica",24,1,3,0,118.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0566,QU0551,PE034,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Ullujaya, Ocucaje, Ica",82,26,7,0,22824.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0568,QU0553,PE038,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,30,24,30,0,21.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0569,QU0554,PE039,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",Costa Sur,100,24,24,0,13913.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0570,QU0555,PE040,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,22,3,10,0,56.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0571,QU0556,PE042,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,53,48,8,0,1971.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0572,QU0557,PE043,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,11,1,3,0,53.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0573,QU0558,PE044,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,15,3,8,0,131.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0574,QU0559,PE045,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Región Sur, Quillagua, Valle de Loa",51,29,11,3,560.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0575,QU0560,PE046A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,54,25,10,0,151.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0576,QU0561,PE046B,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,61,28,30,0,229.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0577,QU0562,PE047,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru","Armatambo, Lima, Central Coast",32,20,9,0,4415.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0578,QU0563,PE048,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,9,9,3,1,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0579,QU0564,PE049,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,7,6,1,0,4.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0580,QU0565,PE050,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",foothills of Cerro Solar,20,2,20,0,479.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0581,QU0566,PE051A,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,5,10,0,334.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0583,QU0568,PE052,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,40,6,31,0,1200.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0584,QU0569,PE053,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,50,24,8,0,1234.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0585,QU0570,PE054,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,19,6,4,0,155.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0586,QU0571,PE055,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,189,27,31,0,24249.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0587,QU0572,PE056,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,162,7,18,0,3232.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0588,QU0573,PE057,"Museo Nacional de Arqueología, Antropología e Historia del Perú, Lima, Peru",,32,11,2,0,115.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0589,QU0574,QU001,"Dallas Museum of Art, Dallas, TX, USA",,33,33,12,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0590,QU0575,QU002,"Dallas Museum of Art, Dallas, TX, USA",,85,35,10,0,506.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0591,QU0576,QU003,"Dallas Museum of Art, Dallas, TX, USA",,39,17,5,0,1902.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0592,QU0577,QU004,"Dallas Museum of Art, Dallas, TX, USA",,60,56,6,0,9.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0593,QU0578,QU005,"Dallas Museum of Art, Dallas, TX, USA",,57,57,2,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0594,QU0579,QU006,"Dallas Museum of Art, Dallas, TX, USA",,18,18,5,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0595,QU0580,QU007,"Dallas Museum of Art, Dallas, TX, USA",,89,89,23,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0596,QU0581,QU008,"Dallas Museum of Art, Dallas, TX, USA",,21,21,2,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0597,QU0582,QU009,"Dallas Museum of Art, Dallas, TX, USA",,160,160,11,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0598,QU0583,QU010,"Dallas Museum of Art, Dallas, TX, USA",,45,45,2,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes
+KH0599,QU0584,QU011,"Dallas Museum of Art, Dallas, TX, USA",,120,120,24,0,0.0,,,,,,False,valores faltantes,,,,,,False,valores faltantes

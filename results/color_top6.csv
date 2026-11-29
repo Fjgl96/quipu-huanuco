@@ -1,0 +1,7 @@
+﻿puesto,okr_id,acento_A_estatal,acento_B_local,contraste
+1,KH0007,MB,MB,False
+2,KH0175,B,B,False
+3,KH0482,HB,AB,True
+4,KH0234,LB,LB,False
+5,KH0494,AB,NB,True
+6,KH0343,AB,AB,False

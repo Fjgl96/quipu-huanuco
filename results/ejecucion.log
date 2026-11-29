@@ -1,0 +1,21 @@
+{"fichas_kh": 587, "quipus_qu": 582, "valores_completos": 110, "evaluables": 29, "no_evaluables_motivo": {"valores faltantes": 477, "menos de 6 grupos": 81}, "compatibles": 2, "compatibles_y_significativas": 0, "significativas_p05": 7, "esperadas_por_azar": 1.4500000000000002, "p_binomial": 0.0004594259716878831, "d_min": 0.053901125345797905, "d_mediana_nulo": 0.45986632617673945}
+{"fichas_kh": 587, "quipus_qu": 582, "valores_completos": 110, "evaluables": 91, "no_evaluables_motivo": {"valores faltantes": 477, "menos de 6 cuerdas": 19}, "compatibles": 24, "compatibles_y_significativas": 4, "significativas_p05": 8, "esperadas_por_azar": 4.55, "p_binomial": 0.08542614169579635, "d_min": 0.003736444442282164, "d_mediana_nulo": 0.1871063329203247}
+ puesto okr_id quipu_id alias  n_cuerdas  n_grupos  d_grupo  p_grupo   z_grupo  k_grupo   suma
+      1 KH0007   QU0006 AS006         42        12 0.121279 0.039801 -1.677712      6.0 1314.0
+      2 KH0175   QU0171 AS159         35         8 0.145056 0.014925 -2.008758      6.0  483.0
+      3 KH0482   QU0467 UR246         34         8 0.152999 0.009950 -2.654394      6.0 2281.0
+      4 KH0234   QU0228 AS214         20         6 0.261242 0.039801 -1.842503      6.0  188.0
+      5 KH0494   QU0479 UR258         41         6 0.269014 0.004975 -3.393920      6.0 1993.0
+      6 KH0343   QU0329 UR107         25        12 0.378794 0.029851 -1.527529      6.0  288.0
+ puesto okr_id acento_A_estatal acento_B_local  contraste
+      1 KH0007               MB             MB      False
+      2 KH0175                B              B      False
+      3 KH0482               HB             AB       True
+      4 KH0234               LB             LB      False
+      5 KH0494               AB             NB       True
+      6 KH0343               AB             AB      False
+ nivel  fichas_evaluables  compatibles_observadas  mezcla_media  mezcla_max  p_global
+ grupo                 29                       2          1.39           3  0.388060
+cuerda                 91                      24         23.23          30  0.422886
+exit=0
+Sun Nov 29 08:31:06 HPS 2026

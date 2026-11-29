@@ -1,0 +1,58 @@
+{
+  "commit": "00f56d77fd021ead55177dd046c34340638c2609",
+  "tau": 0.1,
+  "permutaciones": 200,
+  "semilla": 20261129,
+  "modelo_sumas": [
+    800.0,
+    700.0,
+    800.0,
+    580.0,
+    148.0,
+    500.0,
+    500.0
+  ],
+  "modelo_grupos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "grupo": {
+    "fichas_kh": 587,
+    "quipus_qu": 582,
+    "valores_completos": 110,
+    "evaluables": 29,
+    "no_evaluables_motivo": {
+      "valores faltantes": 477,
+      "menos de 6 grupos": 81
+    },
+    "compatibles": 2,
+    "compatibles_y_significativas": 0,
+    "significativas_p05": 7,
+    "esperadas_por_azar": 1.4500000000000002,
+    "p_binomial": 0.0004594259716878831,
+    "d_min": 0.053901125345797905,
+    "d_mediana_nulo": 0.45986632617673945
+  },
+  "cuerda": {
+    "fichas_kh": 587,
+    "quipus_qu": 582,
+    "valores_completos": 110,
+    "evaluables": 91,
+    "no_evaluables_motivo": {
+      "valores faltantes": 477,
+      "menos de 6 cuerdas": 19
+    },
+    "compatibles": 24,
+    "compatibles_y_significativas": 4,
+    "significativas_p05": 8,
+    "esperadas_por_azar": 4.55,
+    "p_binomial": 0.08542614169579635,
+    "d_min": 0.003736444442282164,
+    "d_mediana_nulo": 0.1871063329203247
+  }
+}
