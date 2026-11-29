@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué quipus del corpus se leen como el Quipu de Huánuco?</title>
+<style>
+  body { margin: 0; padding: 24px; background: #f7f3ea; color: #3b2f25; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .sub { color: #6b6259; margin: 0 0 16px; }
+  table { border-collapse: collapse; background: #fff; font-size: 14px; width: 100%; }
+  th, td { border: 1px solid #d9d2c6; padding: 5px 9px; text-align: left; }
+  th { background: #efe9dd; }
+  img { width: 100%; background: #fff; border: 1px solid #d9d2c6; }
+  code { background: #efe9dd; padding: 1px 5px; border-radius: 3px; }
+  .nota { background: #fff; border-left: 4px solid #b23a48; padding: 10px 14px; }
+  a { color: #2f5d8a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>¿Qué quipus del corpus se leen como el Quipu de Huánuco?</h1>
+  <p class="sub">Hackatón Global del Quipu 2026 · pregunta principal: nivel 2 · <a href="README.md">README</a> · <a href="presentacion.pptx">láminas</a> · <a href="USO_DEL_CORPUS.md">uso del corpus</a></p>
+
+  <h2>Respuesta corta</h2>
+  <table>
+    <tr><th>Pregunta</th><th>Respuesta con estos datos</th></tr>
+    <tr><td>1. Patrones</td><td>2 de 29 fichas evaluables quedan a d ≤ 0,10 del modelo, pero sus propias mezclas producen de media 1,4: no es una regularidad verificable a ese umbral.</td></tr>
+    <tr><td>2. Cinco quipus</td><td><b>KH0482 (UR246), KH0175 (AS159), KH0007 (AS006), KH0234 (AS214) y KH0494 (UR258)</b>: su orden se acerca al modelo más que sus mezclas. Solo las tres primeras están además cerca de sus proporciones.</td></tr>
+    <tr><td>3. Evidencia</td><td>7 de 29 fichas evaluables tienen p ≤ 0,05, donde el azar predeciría 1,45 (p binomial ≈ 0,0005).</td></tr>
+  </table>
+  <p class="nota">Una coincidencia evidencia una estructura compatible. No traduce el quipu ni prueba que registraba lo mismo.</p>
+
+  <h2>El modelo</h2>
+  <p>La ficha oficial (QU1001) se ordena en siete tramos: A1 A2 B1 B2 X A3 B3 = 800, 700, 800, 580, (148), 500, 500. El bloque estatal suma 2 000 y el local 1 880.</p>
+  <img src="figs/modelo_huanuco.png" alt="Quipu de Huánuco">
+
+  <h2>Los cinco y el sexto</h2>
+  <table>
+    <tr><th>Puesto</th><th>Ficha</th><th>Nombre</th><th>Cuerdas</th><th>Grupos</th><th>d</th><th>p</th></tr>
+    <tr><td>1</td><td>KH0007</td><td>AS006</td><td>42</td><td>12</td><td>0,121</td><td>0,040</td></tr>
+    <tr><td>2</td><td>KH0175</td><td>AS159</td><td>35</td><td>8</td><td>0,145</td><td>0,015</td></tr>
+    <tr><td>3</td><td>KH0482</td><td>UR246</td><td>34</td><td>8</td><td>0,153</td><td>0,010</td></tr>
+    <tr><td>4</td><td>KH0234</td><td>AS214</td><td>20</td><td>6</td><td>0,261</td><td>0,040</td></tr>
+    <tr><td>5</td><td>KH0494</td><td>UR258</td><td>41</td><td>6</td><td>0,269</td><td>0,005</td></tr>
+    <tr><td>6</td><td>KH0343</td><td>UR107</td><td>25</td><td>12</td><td>0,379</td><td>0,030</td></tr>
+  </table>
+  <img src="figs/top5.png" alt="Los seis quipus más cercanos, en el orden registrado">
+
+  <h2>Validación</h2>
+  <img src="figs/distancia_vs_nulo.png" alt="Distancia al modelo: orden registrado contra mezclas">
+  <img src="figs/coincidencias_nulo.png" alt="Coincidencias por mezcla global">
+
+  <h2>Reproducir</h2>
+  <p><code>python -I src/run.py</code> descarga el corpus del commit fijado y regenera resultados y figuras. <code>python -I src/run.py 20</code> es la demo rápida. El código es MIT y el uso de IA está declarado en el README.</p>
+</main>
+</body>
+</html>
