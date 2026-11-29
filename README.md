@@ -3,6 +3,10 @@
 Hackatón Global del Quipu 2026 (Cusco y online, 27–29 de noviembre de 2026).
 **Pregunta principal: nivel 2** (los cinco quipus que mejor representan el género del modelo etnohistórico). También responde el nivel 1 (patrones compatibles) y el 3 (cómo demostrar que no es coincidencia).
 
+- **Demo desplegada:** https://fjgl96.github.io/quipu-huanuco/
+- **Láminas:** [`presentacion.pptx`](presentacion.pptx)
+- **Ejecución en vivo:** `python -I src/run.py 20` (unos 15 s)
+
 > **Declaración de uso de IA (sección 9 de las bases).** Este trabajo se hizo durante la hackatón con un asistente de IA, **ZCode (modelo GLM-5.4)**. El asistente escribió el código de `src/run.py` y `src/slides.py`, lo ejecutó y redactó este README y las láminas a partir de los resultados. También fijó, por su cuenta, el umbral τ = 0,10, el nivel α = 0,05 y la plantilla de siete tramos. El equipo los revisa y debe poder explicarlos.
 
 ## Respuesta corta
