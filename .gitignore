@@ -1,4 +1,4 @@
-# El corpus no se redistribuye (sección 8 de las bases): se descarga del commit fijado en src/run.py
+# El corpus no se incluye en el repositorio: es público y MIT en open-quipu/quipus, de donde lo descarga src/run.py
 data/
 __pycache__/
 *.pyc

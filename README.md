@@ -1,15 +1,16 @@
 # ¿Qué quipus del corpus se leen como el Quipu de Huánuco?
 
-Hackatón Global del Quipu 2026 (Cusco y online, 27–29 de noviembre de 2026).
-**Pregunta principal: nivel 2** (los cinco quipus que mejor representan el género del modelo etnohistórico). También responde el nivel 1 (patrones compatibles) y el 3 (cómo demostrar que no es coincidencia).
+Estudio independiente sobre el corpus Open Quipu. Se inspira en los materiales públicos de la **Hackatón Global del Quipu 2026** (Cusco, 27–29 de noviembre de 2026) y en el modelo etnohistórico del Quipu de Huánuco de **Alejo Rojas**. **No es una participación en esa hackatón.**
 
-- **Demo desplegada:** https://fjgl96.github.io/quipu-huanuco/
+- **Página de resultados:** https://fjgl96.github.io/quipu-huanuco/
 - **Láminas:** [`presentacion.pptx`](presentacion.pptx)
-- **Ejecución en vivo:** `python -I src/run.py 20` (unos 15 s)
+- **Ejecución:** `python -I src/run.py 20` (unos 15 s)
 
-> **Declaración de uso de IA (sección 9 de las bases).** Este trabajo se hizo durante la hackatón con un asistente de IA, **ZCode (modelo GLM-5.4)**. El asistente escribió el código de `src/run.py` y `src/slides.py`, lo ejecutó y redactó este README y las láminas a partir de los resultados. También fijó, por su cuenta, el umbral τ = 0,10, el nivel α = 0,05 y la plantilla de siete tramos. El equipo los revisa y debe poder explicarlos.
+> **Declaración de uso de IA.** Este estudio se hizo con un asistente de IA, **ZCode (modelo GLM-5.4)**. El asistente escribió el código de `src/run.py` y `src/slides.py`, lo ejecutó y redactó este README y las láminas a partir de los resultados. También fijó, por su cuenta, el umbral τ = 0,10, el nivel α = 0,05 y la plantilla de siete tramos. Conviene leerlos como decisiones del asistente.
 
 ## Respuesta corta
+
+El estudio sigue las tres preguntas guía que la hackatón plantea sobre este corpus, tomadas aquí como estructura del análisis:
 
 | Pregunta | Respuesta con estos datos |
 |---|---|
@@ -21,7 +22,7 @@ Una coincidencia evidencia una estructura compatible. No traduce el quipu ni pru
 
 ## El modelo
 
-La ficha oficial del Quipu de Huánuco (`QU1001`) se ordena en siete tramos contiguos:
+La ficha publicada del Quipu de Huánuco (`QU1001`) se ordena en siete tramos contiguos:
 
 | Tramo | Cuerdas | Suma | Papel |
 |---|---|---|---|
@@ -33,7 +34,7 @@ La ficha oficial del Quipu de Huánuco (`QU1001`) se ordena en siete tramos cont
 | A3 | 25 | 500 | servicios estatales |
 | B3 | 26 | 500 | servicios locales |
 
-Bloque A = (800 + 700) + 500 = 2 000. Bloque B = (800 + 580) + 500 = 1 880. El script lee estas sumas de la ficha oficial y no las escribe a mano.
+Bloque A = (800 + 700) + 500 = 2 000. Bloque B = (800 + 580) + 500 = 1 880. El script lee estas sumas de la ficha publicada y no las escribe a mano.
 
 ![Modelo](figs/modelo_huanuco.png)
 
@@ -121,9 +122,10 @@ Son las dos únicas por debajo del umbral estricto. Las dos tienen muchos grupos
 - **Cobertura.** La regla solo evalúa 29 de 587 fichas. Exige valores completos y seis grupos o más. No se forzó ningún dato.
 - **Subsidiarias y espaciado.** No se usaron las cuerdas de nivel 2 en adelante ni los centímetros de `group_spacing_cm`.
 - **Decisión posterior.** El orden del ranking se cambió después de ver los resultados. El orden predeclarado (por `p` y luego `d`) quedó en `results/ranking_predeclarado.csv`; puso en quinto puesto una ficha con d = 0,51 y se descartó por esa razón.
-- **Umbral y nivel.** τ y α los fijó el asistente antes de recorrer el corpus, no el equipo.
+- **Umbral y nivel.** τ y α los fijó el asistente antes de recorrer el corpus, sin intervención del autor del repositorio.
 - **Resolución de p.** Con 200 mezclas, el valor mínimo posible es 0,005.
 - **Color.** Registrado, no puesto a prueba.
+- **Sin contraste externo.** Los cinco candidatos no se contrastaron con el objeto físico ni con la literatura primaria.
 
 ## Reproducir
 
@@ -132,7 +134,7 @@ Requiere Python 3.11 o superior y las librerías de `requirements.txt`. El corpu
 ```bash
 pip install -r requirements.txt
 python -I src/run.py          # descarga el corpus, calcula, escribe results/ y figs/ (unos 90 s)
-python -I src/run.py 20       # demo rápida, con 20 permutaciones (unos 15 s)
+python -I src/run.py 20       # prueba rápida, con 20 permutaciones (unos 15 s)
 python -I src/slides.py       # regenera presentacion.pptx
 ```
 
@@ -146,9 +148,10 @@ python -I src/slides.py       # regenera presentacion.pptx
 | `results/permutacion_global.csv` | Conteo global contra las mezclas |
 | `results/resumen.json` | Todos los conteos de arriba |
 
-## Datos y licencias
+## Datos, créditos y licencias
 
-- Código: MIT (ver `LICENSE`).
-- Corpus: [Open Quipu Research Database](https://github.com/open-quipu/quipus), commit `00f56d77fd021ead55177dd046c34340638c2609`, licencia MIT. Se basa en [Open Khipu Repository 2.1.0](https://doi.org/10.5281/zenodo.18025748).
-- Modelo: ficha y presentación de [las bases de la hackatón](https://hackatonquipu.com/bases).
-- El corpus no se redistribuye aquí, conforme a la sección 8 de las bases.
+- **Código:** MIT (ver `LICENSE`).
+- **Corpus:** [Open Quipu Research Database](https://github.com/open-quipu/quipus), commit `00f56d77fd021ead55177dd046c34340638c2609`, licencia MIT. Se basa en [Open Khipu Repository 2.1.0](https://doi.org/10.5281/zenodo.18025748) y usa la selección curada por Alejo Rojas para Ecosistema del Quipu.
+- **Modelo:** ficha `QU1001` y presentación «Quipu Huánuco» de Alejo Rojas, publicadas en el [sitio de la Hackatón Global del Quipu](https://hackatonquipu.com/bases#modelo).
+- **Preguntas guía:** las tres de la [Hackatón Global del Quipu 2026](https://hackatonquipu.com/), organizada por Inkalab, Proyecto Quipu, Instituto KHIPU y Arándano.
+- El corpus no se incluye en este repositorio: el script lo descarga de su repositorio original, que es público.

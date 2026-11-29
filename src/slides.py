@@ -93,7 +93,7 @@ def main():
     prs = nueva_presentacion()
 
     s = lamina(prs, "¿Qué quipus del corpus se leen como el Quipu de Huánuco?",
-               "Hackatón Global del Quipu 2026 · pregunta principal: nivel 2 (cinco quipus) · también niveles 1 y 3")
+               "Estudio independiente sobre el corpus Open Quipu, inspirado en los materiales públicos de la Hackatón Global del Quipu 2026")
     vinetas(s, [
         "Regla|declarada antes de recorrer el corpus y aplicada igual al orden registrado y a mezclas de ese orden.",
         f"Respuesta corta|solo {g['evaluables']} de {g['fichas_kh']} fichas se pueden evaluar con la regla. "
@@ -190,10 +190,10 @@ def main():
 
     s = lamina(prs, "Declaración de uso de inteligencia artificial")
     vinetas(s, [
-        "Herramienta|asistente de IA ZCode (modelo GLM-5.4), usado durante la hackatón.",
+        "Herramienta|asistente de IA ZCode (modelo GLM-5.4).",
         "Qué hizo|escribió el código de src/run.py y src/slides.py, ejecutó el análisis y redactó README y láminas a partir de los resultados.",
-        "Qué decidió|el umbral τ = 0,10 y la plantilla de 7 tramos los fijó el asistente, no el equipo. El equipo los revisa y los explica.",
-        "Qué no verifica|la lectura con el objeto físico ni con la literatura primaria; eso corresponde al equipo.",
+        "Qué decidió|el umbral τ = 0,10, el nivel α = 0,05 y la plantilla de 7 tramos los fijó el asistente, no el autor del repositorio.",
+        "Qué no verifica|la lectura con el objeto físico ni con la literatura primaria.",
         "Control|todo se reproduce con un comando; reglas, supuestos y exclusiones están a la vista en el README.",
     ], tamano=17)
 
